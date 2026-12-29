@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://humble-landscapes.com/sitemap.xml
